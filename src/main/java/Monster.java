@@ -1,13 +1,13 @@
 import java.util.HashMap;
 import java.util.Objects;
 
-public abstract class Monster {
+public class Monster {
     private Integer hp;
     private Integer xp;
     private Integer maxHP;
     private HashMap<String, Integer> items = new HashMap<>();
 
-    public Monster(Integer hp, Integer xp, Integer maxHP, HashMap<String, Integer> items) {
+    public Monster(Integer maxHP, Integer xp,  HashMap<String, Integer> items) {
         this.maxHP = maxHP;
         hp = maxHP;
         this.xp = xp;
@@ -50,6 +50,8 @@ public abstract class Monster {
         return Objects.hash(hp, xp, maxHP, items);
     }
 
-    @Override
-    String toString () {}
+
+    public toString () {
+        return "hp=" + this.getHp() + "/" + this.getMaxHP();
+    }
 }
