@@ -1,7 +1,7 @@
 import java.util.HashMap;
 import java.util.Objects;
 
-public class Monster {
+public abstract class Monster {
     private Integer hp;
     private Integer xp;
     private Integer maxHP;
@@ -51,7 +51,7 @@ public class Monster {
     }
 
 
-    public toString () {
+    public String toString () {
         return "hp=" + this.getHp() + "/" + this.getMaxHP();
     }
 }
